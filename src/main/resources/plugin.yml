@@ -1,5 +1,6 @@
 name: ${project.name}
 version: ${project.version}
+api-version: '1.21'
 description: ${project.description}
 author: cnaude, modwizcode, SirHedgehog, Xephi
 website: ${project.url}
